@@ -5,11 +5,24 @@
         "Adopciones": "Adopciones",
         "contactUs": "Contáctanos"
     },
-    "Home": {
+    "Hero": {
         "sloganP1": "Mi raza favorita es",
         "sloganP2": "Adoptada",
-        "heroText": "Explore mascotas en busca de un hogar lleno de amor, como el tuyo.",
+        "heroText": "Descubre a las mascotas que buscan un hogar lleno de amor como el tuyo. Nos comprometemos a llevar a cabo un proceso de adopción responsable para garantizar el bienestar de cada animal. A continuación, te contamos más sobre cómo trabajamos.",
         "adoptToday": "Adopta Hoy",
+        "howItWorks": "Cómo funciona",
+        "Cards": {
+            "step1Title": "Meet our pets",
+            "step1Description": "Mira a los rescatados que buscan un hogar definitivo. Todos fueron salvados de situaciones difíciles y viven en hogares temporales hasta encontrar a su familia.",
+            "seeAdoptions": "Ver Disponibles",
+            "learnMore": "Ver más",
+            "step2Title": "Solicita la adopción",
+            "step2Description": "Lee el perfil de tu mascota favorita y llena nuestro breve formulario para asegurarnos de que sean el uno para el otro.",
+            "step3Title": "¡Agenda un encuentro!",
+            "step3Description": "Una vez que nuestro equipo revise y apruebe tu solicitud, nos comunicaremos contigo para presentarte a tu posible nuevo compañero."
+        }
+    },
+    "Home": {
         "musicExperience": "Experiencia con música",
         "home4PawsTitle": {
             "color": "text-blue",

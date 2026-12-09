@@ -3,8 +3,6 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { byPrefixAndName } from "@awesome.me/kit-e994b6ac63/icons";
 
 import { navigation } from "../../../utils";
 import logo from "../../../assets/kuta-logo-py.png";
@@ -31,14 +29,14 @@ export default function Navigation({ isAdoption = false }: NavigationProps) {
       .split("; ")
       .find((row) => row.startsWith("KUTAAPP_LOCALE="))
       ?.split("=")[1];
-      if(cookieLocale){
-        setLocale(cookieLocale);
-      } else {
-        const browserLocale = navigator.language.slice(0,2);
-        setLocale(browserLocale);
-        document.cookie = `KUTAAPP_LOCALE=${browserLocale};`;
-        router.refresh();
-      }
+    if (cookieLocale) {
+      setLocale(cookieLocale);
+    } else {
+      const browserLocale = navigator.language.slice(0, 2);
+      setLocale(browserLocale);
+      document.cookie = `KUTAAPP_LOCALE=${browserLocale};`;
+      router.refresh();
+    }
   }, [router]);
 
   useEffect(() => {
@@ -58,7 +56,7 @@ export default function Navigation({ isAdoption = false }: NavigationProps) {
     setIsOpen(false);
     document.cookie = `KUTAAPP_LOCALE=${newLocale};`;
     router.refresh();
-  }
+  };
 
   const currentLabel = locale === "es" ? "Español" : "English";
   const alternateLabel = locale === "es" ? "English" : "Español";
@@ -67,12 +65,8 @@ export default function Navigation({ isAdoption = false }: NavigationProps) {
 
   return (
     <>
-      <nav
-        className={`md:mx-12 sm:mx-7 mx-5 ${
-          isAdoption ? "bg-purple" : "bg-white"
-        }`}
-      >
-        <div className="flex justify-between w-full">
+      <nav className={` ${isAdoption ? "bg-purple" : "bg-white"}`}>
+        <div className="flex justify-between w-full ">
           <div className="flex items-center align-left">
             <Link href="/" passHref>
               <Image
@@ -136,7 +130,12 @@ export default function Navigation({ isAdoption = false }: NavigationProps) {
                   isAdoption ? "text-white" : "text-slate-800"
                 }  mr-4 ${openMenu ? "ml-44" : "ml-4"}`}
               >
-                <FontAwesomeIcon icon={byPrefixAndName.fas["bars"]} size="xl" />
+                <span
+                  className="material-symbols-outlined"
+                  style={{ fontSize: "24px" }}
+                >
+                  menu
+                </span>
               </button>
               {openMenu && (
                 <ul className="fixed top-20 right-1 left-1 flex flex-col rounded-lg bg-white w-full md:hidden">

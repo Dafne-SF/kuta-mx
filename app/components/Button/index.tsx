@@ -1,29 +1,36 @@
 import "./styles.sass";
 
-export default function Button({ data }: any) {
-  const {
-    title,
-    type,
-    metadata: { url, action, color, sin_borde },
-  } = data;
+interface ButtonProps {
+  title: string;
+  variant?: "outlined" | "filled" | "blueOutline" | "blueLink";
+  link?: string;
+  onClick?: () => void;
+}
+
+const buttonStyles = {
+  outlined: "",
+  filled: "w-fit bg-purple text-white py-2 px-5  hover:bg-violet-950",
+  blueOutline: "",
+  blueLink: "text-blue font-medium",
+};
+
+export default function Button({
+  title,
+  variant = "filled",
+  link,
+  onClick,
+}: ButtonProps) {
   return (
     <>
-      {url ? (
+      {link ? (
         <a
-          className={`${
-            sin_borde
-              ? ` text-white`
-              : "bg-transparent border hover:bg-gradient-to-r from-purple to-violet-900 hover:text-white hover:border-transparent transition duration-300 ease-in-out text-purple"
-          } flex flex-1 rounded-md py-2 justify-center`}
-          style={
-            sin_borde ? { backgroundColor: color } : { borderColor: color }
-          }
-          href={url}
+          className={` text-base font-medium flex items-center align-middle rounded-lg ${buttonStyles[variant]}`}
+          href={link}
         >
           {title}
         </a>
       ) : (
-        <button onClick={() => action()} className="w-full">
+        <button onClick={onClick} className="w-full">
           {title}
         </button>
       )}
