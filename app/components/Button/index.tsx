@@ -9,8 +9,9 @@ interface ButtonProps {
 
 const buttonStyles = {
   outlined: "",
-  filled: "w-fit bg-purple text-white py-2 px-5  hover:bg-violet-950",
-  blueOutline: "",
+  filled: "w-fit bg-purple text-white py-2 px-5 hover:bg-violet-950",
+  blueOutline:
+    "w-fit text-blue border border-blue py-2 px-5 hover:bg-blue hover:text-white",
   blueLink: "text-blue font-medium",
 };
 

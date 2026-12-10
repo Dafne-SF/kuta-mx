@@ -1,7 +1,7 @@
 "use client";
 import Image from "next/image";
 import dog from "../../../assets/three-step-dog.png";
-import golden from "../../../assets/goldenRetriever.png";
+import freya from "../../../assets/Freya.png";
 import purpePawsLeft from "../../../assets/purplePawsLeft.png";
 import purpePawsRight from "../../../assets/purplePawsRight.png";
 import blueEmphasis from "../../../assets/blueEmphasis.png";
@@ -23,6 +23,7 @@ import { DynamicTitle } from "../DynamicTitle/dynamicTitle";
 import Statistics from "../Statistics";
 import { useEffect, useState } from "react";
 import Hero from "../Hero";
+import Button from "../Button";
 
 export default function Landing() {
   const t = useTranslations("Home");
@@ -84,16 +85,14 @@ export default function Landing() {
                     __html: t("home4PawsDesc").replace(/\n/g, "<br/><br/>"),
                   }}
                 ></p>
-                <div>
-                  <Link href={"/nosotros"}>
-                    <button className="bg-white text-blue border border-blue font-medium text-sm py-3 px-4 rounded-lg hover:bg-blue hover:text-white hover:border-transparent transition duration-300 ease-in-out">
-                      {t("knowMore")}
-                    </button>
-                  </Link>
-                </div>
+                <Button
+                  title={t("knowMore")}
+                  variant="blueOutline"
+                  link="/nosotros"
+                />
               </div>
               <div className="md:w-1/2">
-                <Image src={golden} alt={"Golden Retrieveer"} />
+                <Image src={freya} alt={"Golden Retrieveer"} />
               </div>
             </div>
           </section>

@@ -35,7 +35,7 @@ export default function Cards() {
           >
             <div className="flex flex-col gap-2.5">
               <div className="flex flex-row gap-3 items-center">
-                <div className="h-11 w-11 rounded-full flex pr-1.5 bg-blue items-center justify-center font-caveat text-2xl leading-none text-white">
+                <div className="h-11 w-11 shrink-0 rounded-full flex pr-1.5 bg-blue items-center justify-center font-caveat text-2xl leading-none text-white">
                   {index + 1}
                 </div>
                 <h5 className="font-kulim font-semibold text-slate-800 text-lg ">
