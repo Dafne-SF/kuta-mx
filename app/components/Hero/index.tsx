@@ -21,7 +21,7 @@ export default function Hero() {
               <h3
                 className="uppercase font-bold text-5xl text-white kulim text-center sm:text-start
                   sm:text-5xl
-                  md:text-7xl"
+                  md:text-6xl lg:text-7xl"
               >
                 {t("sloganP1")}{" "}
                 <span className="text-purple">{t("sloganP2")}</span>
@@ -70,7 +70,7 @@ export default function Hero() {
               style={{ height: "30px", width: "auto" }}
             />
           </div>
-          <div className="md:h-[250px] rounded-2xl p-2.5 bg-white/15 backdrop-blur-xl border border-white/30 shadow-[inset_0_1px_1px_rgba(255,255,255,0.6),0_8px_24px_rgba(0,0,0,0.12)]">
+          <div className="md:min-h-[250px] rounded-2xl p-2.5 bg-white/15 backdrop-blur-xl border border-white/30 shadow-[inset_0_1px_1px_rgba(255,255,255,0.6),0_8px_24px_rgba(0,0,0,0.12)]">
             <Cards />
           </div>
         </div>
@@ -79,8 +79,11 @@ export default function Hero() {
           width={503}
           height={567}
           alt="pets"
-          className="absolute md:block hidden right-0 z-0 sm:top-28 md:top-0 md:h-[567px] md:w-[503px]"
-          // style={{ height: "30px", width: "auto" }}
+          className="
+            hidden md:block absolute right-0 z-0
+            md:top-32 md:w-[370px] md:h-auto
+            lg:top-0 lg:w-[503px] lg:h-[567px]
+          "
         />
       </section>
     </>

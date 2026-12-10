@@ -4,6 +4,7 @@ import Footer from "../app/components/Footer";
 import "../styles/styles.sass";
 import { getHomePageData } from "../app/api";
 import Landing from "../app/components/Home";
+import webPaws from "../assets/web-paw-background.png";
 import Hero from "./components/Hero";
 
 async function Home() {
@@ -18,7 +19,7 @@ async function Home() {
   }
   return (
     <main>
-      <div className="bg-yellow p-5 md:px-10 md:py-8 sm:p-[30px] flex flex-col gap-5">
+      <div className="bg-yellow bg-center bg-[url('../assets/web-paw-background.png')] p-5 md:px-10 md:py-8 sm:p-[30px] flex flex-col gap-5">
         <div className="max-w-7xl mx-auto w-full">
           <Navigation />
         </div>
