@@ -24,6 +24,8 @@ import Statistics from "../Statistics";
 import { useEffect, useState } from "react";
 import Hero from "../Hero";
 import Button from "../Button";
+import Steps from "../AdoptionSteps/steps";
+import NextSteps from "../AdoptionSteps/nextSteps";
 
 export default function Landing() {
   const t = useTranslations("Home");
@@ -97,7 +99,8 @@ export default function Landing() {
             </div>
           </section>
           {/* section 2 */}
-          <AdoptionSteps isLanding />
+          <Steps />
+          <NextSteps />
           {/* section 3 */}
           <section className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 relative">
             <div className="max-w-7xl mx-auto flex justify-center flex-col gap-y-14 relative z-10">

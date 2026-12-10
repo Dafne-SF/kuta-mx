@@ -92,6 +92,31 @@
                 "In Kuta"
             ]
         },
+        "description": "At Kuta, we follow a thoughtful process to ensure every pet finds a safe, loving, and suitable home. Here are the steps to welcome your new best friend:",
+        "stepOne": {
+            "title": "Meet the Pets",
+            "description": "Browse through the cats and dogs currently looking for a home and see who steals your heart.",
+            "button": "See Available Adoptions",
+            "link": "/adopciones"
+        },
+        "stepTwo": {
+            "title": "Submit Your Application",
+            "description": "Answer the questions to learn more about yourself, your family dynamics, and your home.",
+            "button": "See Available Adoptions",
+            "link": "/adopciones"
+        },
+        "stepThree": {
+            "title": "Set Up A Date",
+            "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
+            "button": "See Available Adoptions",
+            "link": "/adopciones"
+        },
+        "stepFour": {
+            "title": "If there's chemistry... Let's continue!",
+            "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
+            "button": "Learn More",
+            "link": "/adopciones"
+        },
         "firstStep": "Fill the adoption questionnare",
         "firstStepDesc": "Tell us about yourself and your environment to make sure the pet fits your lifestyle.",
         "secondStep": "First date with the pet",
@@ -102,6 +127,34 @@
         "requirement2": "Have a comfortable bed for your pets break",
         "requirement3": "Have an identification plate",
         "requirement4": "And most importantly: a lot of love and commitment"
+    },
+    "NextSteps": {
+        "title": {
+            "color": "text-yellow",
+            "highlightPosition": 1,
+            "parts": [
+                "What Comes",
+                "Next",
+                "?"
+            ]
+        },
+        "description": "Once you've decided to welcome the new member, it will be important to consider the following.",
+        "requirementOne": {
+            "title": "Basic Expenses",
+            "description": "Collection of basic expenses: vaccinations, deworming, and spaying/neutering."
+        },
+        "requirementTwo": {
+            "title": "A Cozy Bed",
+            "description": "A comfortable bed ready for them to rest and settle into their new home."
+        },
+        "requirementThree": {
+            "title": "An ID Tag",
+            "description": "A tag with your contact info to keep your pet safe from day one."
+        },
+        "requirementFour": {
+            "title": "Love & Commitment",
+            "description": "A lifelong promise of patience, care, and unconditional love."
+        }
     },
     "Process": {
         "firstStep": "Rescue",
