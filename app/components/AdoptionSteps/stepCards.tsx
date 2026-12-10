@@ -46,7 +46,7 @@ export default function StepCards() {
   ];
 
   return (
-    <div className="flex flex-row gap-5">
+    <div className="md:grid md:grid-cols-2 lg:flex lg:flex-row gap-5">
       {steps.map((step, index) => {
         return (
           <div
