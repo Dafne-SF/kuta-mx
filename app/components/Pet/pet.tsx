@@ -93,7 +93,7 @@ export default function Pet({ isLanding = false }: PetProps) {
               <div className="relative group w-full overflow-hidden rounded-t-lg">
                 <div className="relative transition duration-300 md:group-hover:brightness-50">
                   <div
-                    className={`rounded-t-lg h-[300px] w-full ${isLanding ? "md:w-[300px] md:h-[300px]" : "md:w-[303px]"} `}
+                    className={`rounded-t-lg w-full aspect-square`}
                     style={{
                       background: `url(${foto_mascota_1.imgix_url})`,
                       backgroundSize: "cover",
@@ -143,7 +143,6 @@ export default function Pet({ isLanding = false }: PetProps) {
                   <h2 className="inter font-medium text-xl text-slate-800">
                     {title}
                   </h2>
-                  {metadata.genero?.value}
                   <div className="flex flex-row gap-x-2">
                     <div className="px-3 py-1 bg-slate-200 rounded-full flex justify-center text-slate-800 inter items-center capitalize">
                       {raza}
