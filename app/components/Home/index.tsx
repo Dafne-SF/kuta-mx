@@ -156,7 +156,7 @@ export default function Landing() {
             id="process"
             className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 relative"
           >
-            <div className="bg-lightBlue rounded-lg p-5 flex flex-col max-w-7xl mx-auto gap-y-5 relative overflow-hidden sm:p-12 md:p-20 md:gap-y-16">
+            <div className="bg-lightBlue rounded-lg p-5 flex flex-col max-w-7xl mx-auto gap-y-5 relative overflow-hidden sm:p-12 lg:p-20 lg:gap-y-16">
               <div className="flex flex-col gap-y-2 md:z-10 md:gap-y-4">
                 <div className="flex flex-row justify-center items-center">
                   <DynamicTitle
@@ -202,12 +202,11 @@ export default function Landing() {
             className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 relative"
           >
             <div className="flex flex-row max-w-7xl mx-auto gap-x-20">
-              <Image
-                src={catPhone}
-                alt={"Cat Phone"}
-                className="hidden md:w-1/2 md:block h-auto shrink-0"
-              />
-              <div className="flex flex-col gap-y-5 md:w-1/2">
+              <div className="hidden md:w-1/2 lg:block h-auto shrink-0">
+                <Image src={catPhone} alt={"Cat Phone"} className="" />
+              </div>
+
+              <div className="flex flex-col gap-y-5 lg:w-1/2">
                 <DynamicTitle
                   namespace={"Home"}
                   translationKey={"storiesTitle"}
