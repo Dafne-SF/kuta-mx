@@ -9,8 +9,8 @@ import Questionnaire from "./components/cuestionario";
 const Cuestionario = () => {
   return (
     <Suspense>
-      <main className="questionnaire-main">
-        <div className="md:px-10 pt-8">
+      <main className="questionnaire-main relative">
+        <div className="md:px-10 pt-8 px-5 overflow-visible z-50">
           <Navigation isAdoption />
         </div>
         <Questionnaire />

@@ -130,24 +130,26 @@ export default function Navigation({ isAdoption = false }: NavigationProps) {
                 onClick={() => setOpenMenu(!openMenu)}
                 className={`md:hidden ${
                   isAdoption ? "text-white" : "text-slate-800"
-                }  mr-4 ${openMenu ? "ml-44" : "ml-4"}`}
+                } mr-4 ml-4`}
               >
                 <span
                   className="material-symbols-outlined"
                   style={{ fontSize: "24px" }}
                 >
-                  menu
+                  {openMenu ? "close" : "menu"}
                 </span>
               </button>
+
               {openMenu && (
-                <ul className="fixed top-20 right-1 left-1 flex flex-col rounded-lg bg-white w-full md:hidden">
+                <ul className="fixed top-28 inset-x-4 z-50 flex flex-col rounded-lg bg-white shadow-xl border border-slate-200 p-2 md:hidden">
                   {navigation.map((item: any, index: number) => (
-                    <li key={index} className="my-2">
+                    <li key={index} className="my-1">
                       <a
-                        className="landing-text block px-4 py-2"
+                        className="block px-4 py-2 font-inter text-slate-800 hover:bg-slate-100 rounded-md"
                         href={item.link}
+                        onClick={() => setOpenMenu(false)}
                       >
-                        {item.label}
+                        {t(item.label)}
                       </a>
                     </li>
                   ))}
