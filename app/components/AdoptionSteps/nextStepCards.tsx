@@ -1,7 +1,13 @@
 import { useTranslations } from "next-intl";
 import React from "react";
 
-export default function NextStepCards() {
+interface NextStepCardsProps {
+  shadowed?: boolean;
+}
+
+export default function NextStepCards({
+  shadowed = false,
+}: NextStepCardsProps) {
   const t = useTranslations("NextSteps");
 
   const requirements = [
@@ -35,7 +41,7 @@ export default function NextStepCards() {
       {requirements.map((requirement, index) => {
         return (
           <div
-            className="rounded-xl lg:items-center flex flex-row p-4 gap-4 bg-white"
+            className={`rounded-xl lg:items-center flex flex-row p-4 gap-4 bg-white ${shadowed && "shadow-md"}`}
             key={index}
           >
             <div

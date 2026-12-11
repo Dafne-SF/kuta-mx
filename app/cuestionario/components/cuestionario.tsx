@@ -2,10 +2,7 @@
 
 import { useEffect, useState, useRef } from "react";
 import { useSearchParams, useRouter } from "next/navigation";
-import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
-import { byPrefixAndName } from "@awesome.me/kit-e994b6ac63/icons";
 import moment from "moment";
-import { content } from "../../../assets/Content/content";
 import Loading from "./loading";
 import Sending from "./sending";
 import benchDog from "../../../assets/benchDog.png";
@@ -18,6 +15,8 @@ import AdoptionSteps from "@/app/components/AdoptionSteps/adoptionSteps";
 import Requirements from "@/app/components/Requirements/requirements";
 import { useTranslations } from "next-intl";
 import dayjs from "dayjs";
+import Steps from "@/app/components/AdoptionSteps/steps";
+import NextSteps from "@/app/components/AdoptionSteps/nextSteps";
 
 const Questionnaire = () => {
   const t = useTranslations("AdoptionProcess");
@@ -332,9 +331,8 @@ const Questionnaire = () => {
             currentSection !== 0 ? "hidden" : "block"
           }`}
         >
-          <article className="flex flex-col sm:flex-row gap-y-6 gap-x-6 max-w-7xl mx-auto">
-            <AdoptionSteps isAdoption></AdoptionSteps>
-
+          <article className="flex flex-col-reverse md:flex-row gap-y-6 gap-x-6 max-w-7xl mx-auto">
+            <Steps variant="condensed" />
             <div className="flex-1">
               <div className="mascot-data">
                 <div
@@ -342,7 +340,7 @@ const Questionnaire = () => {
                 >
                   <div className="relative">
                     <div
-                      className={`rounded-t-lg h-[300px] md:w-[300px] lg:w-full`}
+                      className={`rounded-t-lg md:w-[300px]  aspect-square`}
                       style={{
                         background: `url(${foto_mascota_1.imgix_url})`,
                         backgroundSize: "cover",
@@ -426,15 +424,7 @@ const Questionnaire = () => {
             </div>
           </article>
         </section>
-        <section
-          className={`px-5 py-6 sm:px-7 md:px-12 ${
-            currentSection !== 0 ? "hidden" : "block"
-          }`}
-        >
-          <div className="max-w-7xl mx-auto">
-            <Requirements isAdoption></Requirements>
-          </div>
-        </section>
+        <NextSteps simplified />
         <section
           className={`px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 ${
             currentSection !== 0 ? "hidden" : "block"

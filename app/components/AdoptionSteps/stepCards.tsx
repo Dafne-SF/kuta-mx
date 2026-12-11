@@ -7,7 +7,11 @@ import step4Illustration from "../../../assets/step-4.png";
 import Image from "next/image";
 import Button from "../Button";
 
-export default function StepCards() {
+interface StepCardsProps {
+  condensed?: boolean;
+}
+
+export default function StepCards({ condensed = false }: StepCardsProps) {
   const t = useTranslations("AdoptionSteps");
 
   const steps = [
@@ -18,6 +22,7 @@ export default function StepCards() {
       linkText: t("stepOne.button"),
       link: t("stepOne.link"),
       image: step1Illustration,
+      visible: !condensed,
     },
     {
       title: t("stepTwo.title"),
@@ -26,6 +31,7 @@ export default function StepCards() {
       linkText: t("stepTwo.button"),
       link: t("stepTwo.link"),
       image: step2Illustration,
+      visible: true,
     },
     {
       title: t("stepThree.title"),
@@ -34,6 +40,7 @@ export default function StepCards() {
       linkText: t("stepThree.button"),
       link: t("stepThree.link"),
       image: step3Illustration,
+      visible: true,
     },
     {
       title: t("stepFour.title"),
@@ -42,54 +49,61 @@ export default function StepCards() {
       linkText: t("stepFour.button"),
       link: t("stepFour.link"),
       image: step4Illustration,
+      visible: true,
     },
   ];
 
   return (
-    <div className="md:grid md:grid-cols-2 lg:flex lg:flex-row gap-5">
-      {steps.map((step, index) => {
-        return (
-          <div
-            key={index}
-            className="flex flex-col gap-5 p-3 rounded-xl shadow-lg flex-1"
-          >
+    <div
+      className={`lg:flex lg:flex-row flex flex-col gap-5 h-full ${condensed ? "md:flex md:flex-col" : "md:grid md:grid-cols-2"}`}
+    >
+      {steps
+        .filter((step) => step.visible)
+        .map((step, index) => {
+          return (
             <div
-              className={`flex items-center justify-center rounded-lg aspect-square ${step.color}`}
+              key={index}
+              className="flex flex-col gap-5 p-3 rounded-xl shadow-lg flex-1 bg-white"
             >
-              <Image
-                src={step.image}
-                alt="step illustration"
-                width={21}
-                height={16}
-                className="shrink-0"
-                style={{ width: "auto" }}
-              />
-            </div>
-            <div className="flex flex-col gap-10 justify-between h-full">
-              <div className="flex flex-col gap-2.5">
-                <div className="flex flex-row gap-3 items-center">
-                  <div
-                    className={`w-11 h-11 shrink-0 rounded-full flex items-center justify-center ${step.color}`}
-                  >
-                    <h3 className="font-caveat text-3xl pr-1 text-white">
-                      {index + 1}
+              <div
+                className={`items-center justify-center rounded-lg aspect-square ${step.color} ${condensed ? "hidden" : "flex"}`}
+              >
+                <Image
+                  src={step.image}
+                  alt="step illustration"
+                  width={21}
+                  height={16}
+                  className="shrink-0"
+                  style={{ width: "auto" }}
+                />
+              </div>
+              <div className="flex flex-col gap-10 justify-between h-full">
+                <div className="flex flex-col gap-2.5">
+                  <div className="flex flex-row gap-3 items-center">
+                    <div
+                      className={`w-11 h-11 shrink-0 rounded-full flex items-center justify-center ${step.color}`}
+                    >
+                      <h3 className="font-caveat text-3xl pr-1 text-white">
+                        {index + 1}
+                      </h3>
+                    </div>
+                    <h3 className="font-kulim font-semibold text-slate-800 text-lg">
+                      {step.title}
                     </h3>
                   </div>
-                  <h3 className="font-kulim font-semibold text-slate-800 text-lg">
-                    {step.title}
-                  </h3>
+                  <p className="font-inter text-slate-800">
+                    {step.description}
+                  </p>
                 </div>
-                <p className="font-inter text-slate-800">{step.description}</p>
+                <Button
+                  variant="blueLink"
+                  title={step.linkText}
+                  link={step.link}
+                />
               </div>
-              <Button
-                variant="blueLink"
-                title={step.linkText}
-                link={step.link}
-              />
             </div>
-          </div>
-        );
-      })}
+          );
+        })}
     </div>
   );
 }
