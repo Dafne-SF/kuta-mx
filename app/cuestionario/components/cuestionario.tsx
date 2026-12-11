@@ -328,7 +328,7 @@ const Questionnaire = () => {
       >
         {/* <Journey sections={secciones} currentSection={currentSection} /> */}
         <section
-          className={`pt-[120px]  px-5 sm:px-7 md:px-12 ${
+          className={`p-5 sm:px-7 md:px-12 ${
             currentSection !== 0 ? "hidden" : "block"
           }`}
         >

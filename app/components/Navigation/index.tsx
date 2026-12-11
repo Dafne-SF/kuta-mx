@@ -65,7 +65,9 @@ export default function Navigation({ isAdoption = false }: NavigationProps) {
 
   return (
     <>
-      <nav className={` ${isAdoption ? "bg-purple" : "bg-white"}`}>
+      <nav
+        className={` ${isAdoption ? "bg-purple" : "bg-white"} max-w-7xl mx-auto w-full`}
+      >
         <div className="flex justify-between w-full ">
           <div className="flex items-center align-left">
             <Link href="/" passHref>
