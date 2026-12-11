@@ -65,7 +65,7 @@ export default function StepCards() {
                 style={{ width: "auto" }}
               />
             </div>
-            <div className="flex flex-col gap-10 min-h-[200px] justify-between">
+            <div className="flex flex-col gap-10 justify-between h-full">
               <div className="flex flex-col gap-2.5">
                 <div className="flex flex-row gap-3 items-center">
                   <div
