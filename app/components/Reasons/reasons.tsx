@@ -1,5 +1,3 @@
-import { icon } from "@fortawesome/fontawesome-svg-core";
-import { content } from "../../../assets/Content/content";
 import { useTranslations } from "next-intl";
 import { DynamicTitle } from "../DynamicTitle/dynamicTitle";
 
