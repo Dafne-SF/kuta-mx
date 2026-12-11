@@ -31,11 +31,11 @@ export default function NextStepCards() {
     },
   ];
   return (
-    <div className="flex flex-col gap-3">
+    <div className="flex flex-col md:grid md:grid-cols-2 lg:flex lg:flex-col gap-3">
       {requirements.map((requirement, index) => {
         return (
           <div
-            className="rounded-xl items-center flex flex-row p-4 gap-4 bg-white"
+            className="rounded-xl lg:items-center flex flex-row p-4 gap-4 bg-white"
             key={index}
           >
             <div
