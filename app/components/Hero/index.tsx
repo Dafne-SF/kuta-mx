@@ -4,7 +4,7 @@ import Button from "../Button";
 import Image from "next/image";
 import leftArrow from "../../../assets/down-left-arrow.png";
 import rightArrow from "../../../assets/down-right-arrow.png";
-import heroPets from "../../../assets/hero-pets.png";
+import heroPets from "../../../assets/hero-pets-outline.png";
 import Cards from "./cards";
 
 export default function Hero() {
