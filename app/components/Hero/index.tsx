@@ -2,10 +2,7 @@ import { useTranslations } from "next-intl";
 import "./styles.sass";
 import Button from "../Button";
 import Image from "next/image";
-import leftArrow from "../../../assets/down-left-arrow.png";
-import rightArrow from "../../../assets/down-right-arrow.png";
 import heroPets from "../../../assets/hero-pets-outline.png";
-import Cards from "./cards";
 
 export default function Hero() {
   const t = useTranslations("Hero");
@@ -42,7 +39,6 @@ export default function Hero() {
             height={567}
             alt="pets"
             className="h-[347px] w-[316px] md:w-[400px] lg:w-[500px] md:h-auto sm:-ml-19"
-            // style={{ height: "30px", width: "auto" }}
           />
         </div>
       </section>
