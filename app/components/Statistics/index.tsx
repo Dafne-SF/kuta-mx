@@ -11,21 +11,6 @@ interface StatisticsProps {
 export default function Statistics({ petCount }: StatisticsProps) {
   const t = useTranslations("Statistics");
 
-  const colab = [
-    {
-      icon: "partner_exchange",
-      title: t("collaborators"),
-    },
-    {
-      icon: "sentiment_very_satisfied",
-      title: t("volunteers"),
-    },
-    {
-      icon: "family_home",
-      title: t("fosterHomes"),
-    },
-  ];
-
   const stats = [
     {
       number: "20M",
@@ -68,31 +53,6 @@ export default function Statistics({ petCount }: StatisticsProps) {
               __html: t("statisticsText").replace(/\n/g, "<br/><br/>"),
             }}
           ></p>
-          <div className="grid grid-cols-2 gap-3 items-center sm:flex sm:flex-row">
-            {colab.map((item, index) => (
-              <div
-                key={index}
-                className="bg-white rounded-lg flex flex-col items-center gap-1 py-10 px-6 border border-1 border-slate-200
-                            sm:rounded-t-full sm:rounded-b-lg sm:w-[150px]"
-              >
-                <span
-                  className="material-symbols-outlined text-slate-800"
-                  style={{ fontSize: "50px" }}
-                >
-                  {item.icon}
-                </span>
-                <p className="inter text-sm font-medium text-slate-800 text-center text-nowrap">
-                  {item.title}
-                </p>
-              </div>
-            ))}
-            <h4 className="font-caveat text-[26px] text-wrap text-slate-800 leading-none">
-              {t("howToBePart")}{" "}
-              <Link href="/nosotros#howToHelp" scroll={true}>
-                <span className="text-blue cursor-pointer">{t("here")}</span>
-              </Link>
-            </h4>
-          </div>
         </div>
         <div className="relative flex flex-col items-center gap-5 md:flex-1">
           <Image src={mexicoGraphic} alt={"Map of Mexico"} />

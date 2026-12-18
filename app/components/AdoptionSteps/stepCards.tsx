@@ -6,6 +6,7 @@ import step3Illustration from "../../../assets/step-3.png";
 import step4Illustration from "../../../assets/step-4.png";
 import Image from "next/image";
 import Button from "../Button";
+import Link from "next/link";
 
 interface StepCardsProps {
   condensed?: boolean;
@@ -61,9 +62,10 @@ export default function StepCards({ condensed = false }: StepCardsProps) {
         .filter((step) => step.visible)
         .map((step, index) => {
           return (
-            <div
+            <Link
+              href={step.link}
               key={index}
-              className="flex flex-col gap-5 p-3 rounded-xl shadow-lg flex-1 bg-white"
+              className="flex flex-col gap-5 p-3 rounded-xl shadow-lg flex-1 bg-white hover:shadow-lg hover:shadow-yellow cursor-pointer transition-shadow"
             >
               <div
                 className={`items-center justify-center rounded-lg aspect-square ${step.color} ${condensed ? "hidden" : "flex"}`}
@@ -77,32 +79,22 @@ export default function StepCards({ condensed = false }: StepCardsProps) {
                   style={{ width: "auto" }}
                 />
               </div>
-              <div className="flex flex-col gap-10 justify-between h-full">
-                <div className="flex flex-col gap-2.5">
-                  <div className="flex flex-row gap-3 items-center">
-                    <div
-                      className={`w-11 h-11 shrink-0 rounded-full flex items-center justify-center ${step.color}`}
-                    >
-                      <h3 className="font-caveat text-3xl pr-1 text-white">
-                        {index + 1}
-                      </h3>
-                    </div>
-                    <h3 className="font-kulim font-semibold text-slate-800 text-lg">
-                      {step.title}
+              <div className="flex flex-col gap-2.5 h-full">
+                <div className="flex flex-row gap-3 items-center">
+                  <div
+                    className={`w-11 h-11 shrink-0 rounded-full flex items-center justify-center ${step.color}`}
+                  >
+                    <h3 className="font-caveat text-3xl pr-1 text-white">
+                      {index + 1}
                     </h3>
                   </div>
-                  <p className="font-inter text-slate-800">
-                    {step.description}
-                  </p>
+                  <h3 className="font-kulim font-semibold text-slate-800 text-lg">
+                    {step.title}
+                  </h3>
                 </div>
-                <Button
-                  variant="blueOutline"
-                  fullWidth
-                  title={step.linkText}
-                  link={step.link}
-                />
+                <p className="font-inter text-slate-800">{step.description}</p>
               </div>
-            </div>
+            </Link>
           );
         })}
     </div>
