@@ -65,7 +65,7 @@ export default function StepCards({ condensed = false }: StepCardsProps) {
             <Link
               href={step.link}
               key={index}
-              className="flex flex-col gap-5 p-3 rounded-xl shadow-lg flex-1 bg-white hover:shadow-lg hover:shadow-yellow cursor-pointer transition-shadow"
+              className="flex flex-col gap-5 p-3 rounded-xl shadow-lg flex-1 bg-white hover:shadow-sm hover:shadow-yellow cursor-pointer transition-shadow"
             >
               <div
                 className={`items-center justify-center rounded-lg aspect-square ${step.color} ${condensed ? "hidden" : "flex"}`}
