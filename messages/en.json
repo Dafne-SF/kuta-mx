@@ -8,7 +8,7 @@
     "Hero": {
         "sloganP1": "My favorite breed is",
         "sloganP2": "Adopted",
-        "heroText": "Explore pets looking for a loving home just like yours. We are dedicated to a responsible adoption process to ensure every animal's well-being. Learn more below about how we work.",
+        "heroText": "Meet pets looking for a home like yours. We follow a responsible adoption process for their well-being—see how we work below.",
         "adoptToday": "Adopt Today",
         "howItWorks": "How it works",
         "Cards": {
@@ -33,7 +33,7 @@
                 "For Every Paw"
             ]
         },
-        "home4PawsDesc": "We believe that every pet deserves a second chance and a home where they are loved. Behind every gaze, there is a story, and with your help, they can have a new beginning.\nWe work alongside shelters and rescuers to connect dogs and cats with people willing to give them a life full of love. Adopting not only changes the life of a pet, but also transforms yours.\nOur mission is simple but powerful: to help more animals find a home full of love.",
+        "home4PawsDesc": "Every pet deserves a second chance and a loving home. Alongside shelters and rescuers, we connect dogs and cats with people ready to transform two lives: theirs and yours.Every pet deserves a second chance and a loving home. Alongside shelters and rescuers, we connect dogs and cats with people ready to transform two lives: theirs and yours.",
         "knowMore": "Know More",
         "adoptionTitle": {
             "color": "text-purple",
@@ -93,25 +93,25 @@
                 "In Kuta"
             ]
         },
-        "description": "At Kuta, we follow a thoughtful process to ensure every pet finds a safe, loving, and suitable home. Here are the steps to welcome your new best friend:",
+        "description": "At Kuta, we follow a thoughtful process to find the right home for each pet. Follow these steps to welcome yours:",
         "stepOne": {
             "title": "Meet the Pets",
-            "description": "Browse through the cats and dogs currently looking for a home and see who steals your heart.",
+            "description": "Browse adoptable dogs and cats and see which one steals your heart.",
             "button": "See Available Adoptions"
         },
         "stepTwo": {
             "title": "Submit Your Application",
-            "description": "Answer the questions to learn more about yourself, your family dynamics, and your home.",
+            "description": "Answer some questions to share a bit about you, your family, and your home.",
             "button": "See Available Adoptions"
         },
         "stepThree": {
             "title": "Set Up A Date",
-            "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
+            "description": "Schedule a visit to get to know their personality and see if you click.",
             "button": "See Available Adoptions"
         },
         "stepFour": {
             "title": "If there's chemistry... Let's continue!",
-            "description": "Schedule a meeting to get to know each other, spend some time together, and see if you two hit it off.",
+            "description": "Si hay química, te contactaremos en menos de 72 horas para los últimos pasos.",
             "button": "Learn More"
         },
         "firstStep": "Fill the adoption questionnare",
@@ -155,11 +155,11 @@
     },
     "Process": {
         "firstStep": "Rescue",
-        "firstStepDesc": "We remove animals from situations of abuse, abandonment, or inadequate conditions, giving them a new chance at life.",
+        "firstStepDesc": "We rescue animals from abuse, neglect, or unsafe conditions to give them a fresh start.",
         "secondStep": "Rehabilitation",
-        "secondStepDesc": "We provide medical care, emotional care, and specialty treatments to animals in need, so they can heal and regain their trust.",
+        "secondStepDesc": "We provide medical care, emotional support, and treatments so they can heal and trust again.",
         "thirdStep": "Adoption",
-        "thirdStepDesc": "We accompany the adoption process, connecting each pet with a responsible family ready to give them a loving home."
+        "thirdStepDesc": "We guide adoptions to match each pet with a responsible, loving family."
     },
     "BehindKuta": {
         "role1": "Rescuers",
@@ -271,7 +271,7 @@
                 "Change"
             ]
         },
-        "statisticsText": "Thanks to the support of our incredible collaborators and people like you—committed to the well-being of our furry friends—we’ve helped many animals find a forever home. Each adoption represents a new opportunity, a transformed life, and a story with a happy ending.\nAt Kuta, we remain steadfast in our mission to fight these heartbreaking statistics, one adoption at a time. Because behind every number, there is a face, a gaze waiting to be seen, and a heart that just needs a chance to love.",
+        "statisticsText": "Thanks to our collaborators and people like you, many animals have found a forever home. At Kuta, we stay firm against these statistics one adoption at a time—because behind every number is a gaze waiting to be seen and a heart ready to love.",
         "collaborators": "Collaborators",
         "volunteers": "Volunteers",
         "fosterHomes": "Foster Homes",
