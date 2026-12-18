@@ -156,21 +156,13 @@ export default function Landing() {
             id="process"
             className="px-5 py-10 sm:px-7 sm:py-7 md:px-12 md:py-20 relative"
           >
-            <div className="bg-lightBlue rounded-lg p-5 flex flex-col max-w-7xl mx-auto gap-y-5 relative overflow-hidden sm:p-12 lg:p-20 lg:gap-y-16">
-              <div className="flex flex-col gap-y-2 md:z-10 md:gap-y-4">
-                <div className="flex flex-row justify-center items-center">
-                  <DynamicTitle
-                    namespace={"Home"}
-                    translationKey={"processTitle"}
-                  />
-                  <Image
-                    src={blueEmphasis}
-                    alt={"blue emphasis"}
-                    className="w-5 h-5 ml-1 mb-6 hidden md:block"
-                  />
-                </div>
+            <div className="bg-blue rounded-lg p-5 flex flex-col max-w-7xl mx-auto gap-y-5 relative overflow-hidden sm:p-12 lg:p-20 lg:gap-y-16">
+              <div className="flex flex-col items-center gap-y-2 md:z-10 md:gap-y-4">
+                <h3 className="font-kulim font-semibold text-2xl text-white md:text-4xl sm:text-3xl text-center md:text-left">
+                  {t("processTitleUnstyled")}
+                </h3>
                 <div className="flex justify-center">
-                  <p className="flex justify-center inter text-slate-800 text-center md:w-2/3">
+                  <p className="flex justify-center inter text-slate-100 text-center md:w-1/2">
                     {t("kutaProcess")}
                   </p>
                 </div>

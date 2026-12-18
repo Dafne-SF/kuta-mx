@@ -45,13 +45,14 @@
         },
         "petsInAdoption": "Explora perfiles de perros y gatos que esperan un hogar lleno de amor. Adoptar es fácil, ¡empieza aquí!",
         "processTitle": {
-            "color": "text-blue",
+            "color": "text-white",
             "highlightPosition": 1,
             "parts": [
                 "Descubre Lo Que Hay",
                 "Detrás"
             ]
         },
+        "processTitleUnstyled": "Descubre Lo Que Hay Detrás",
         "kutaProcess": "Somos un grupo de personas apasionadas por los animales, comprometidas con construir para ellos un mundo más justo, compasivo y lleno de amor.",
         "storiesTitle": {
             "color": "text-purple",

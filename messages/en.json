@@ -45,13 +45,14 @@
         },
         "petsInAdoption": "Explore profiles of dogs and cats waiting for loving homes. Adopting is easy—start here!",
         "processTitle": {
-            "color": "text-blue",
+            "color": "text-white",
             "highlightPosition": 1,
             "parts": [
                 "Discover What's",
                 "Behind"
             ]
         },
+        "processTitleUnstyled": "Discover What's Behind",
         "kutaProcess": "We are a group of people passionate about animals, committed to building a more just, compassionate, and loving world for them.",
         "storiesTitle": {
             "color": "text-purple",
